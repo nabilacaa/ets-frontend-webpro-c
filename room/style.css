@@ -496,6 +496,9 @@ body {
 }
 
 .avail .btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
   font-weight: 700;
   cursor: pointer;
   width: 100px;
@@ -505,6 +508,12 @@ body {
   transition: 0.3s ease;
   color: var(--bg);
   background-color: var(--accent);
+  transition: 0.2s ease;
+}
+
+.avail .btn:hover {
+  background-color: #cd581d;
+  transition: 0.2s ease;
 }
 
 /* Footer */
