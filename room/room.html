@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Eepy Hotel</title>
+
+    <!-- Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,700;0,800;1,300;1,400;1,500;1,700;1,800&display=swap"
+      rel="stylesheet"
+    />
+    <!-- 300, 400, 500, 700, 800 -->
+
+    <!-- Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <!-- Style -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Navbar Start -->
+    <nav class="navbar">
+      <div class="avatar">
+        <img src="../image/eepy.png" alt="avatar" width="96" height="54" />
+      </div>
+
+      <div class="navbar-title">
+        <a href="../index.html">Homepage</a>
+        <a href="#room">Room</a>
+      </div>
+
+      <div class="navbar-extra">
+        <div class="sign">
+          <button class="btn white-login" id="loginbtn">Login</button>
+          <button class="btn" id="registbtn">Register</button>
+        </div>
+
+        <div class="profile">
+          <a href="#" id="user"><i data-feather="user"></i></a>
+        </div>
+
+        <div class="hamburger">
+          <a href="#" id="ham-menu"><i data-feather="menu"></i></a>
+        </div>
+      </div>
+
+      <!-- Sidebar muncul di mobile/tablet -->
+      <div class="sidebar" id="sidebar">
+        <a href="../index.html">Homepage</a>
+        <a href="#room">Room</a>
+        <div class="side-sign">
+          <button class="btn white-login" id="side-login">Login</button>
+          <button class="btn" id="side-register">Register</button>
+          <a href="#" id="side-profile" class="side-profile"
+            ><i data-feather="user"></i
+          ></a>
+        </div>
+      </div>
+    </nav>
+    <!-- Navbar End -->
+
+    <!-- Main Section -->
+    <main>
+      <div class="bg"></div>
+
+      <div class="hero">
+        <h1>When do you want to relax?</h1>
+
+        <div class="datepicker">
+          <input type="text" placeholder="Select date" />
+
+          <div class="calendar" hidden>
+            <div class="left-side">
+              <div class="controls">
+                <button class="prev"><i data-feather="arrow-left"></i></button>
+                <strong class="label"></strong>
+              </div>
+              <div class="days">
+                <span>Su</span>
+                <span>Mo</span>
+                <span>Tu</span>
+                <span>We</span>
+                <span>Th</span>
+                <span>Fr</span>
+                <span>Sa</span>
+              </div>
+              <div class="dates"></div>
+            </div>
+
+            <div class="right-side">
+              <div class="controls">
+                <button class="next"><i data-feather="arrow-right"></i></button>
+                <strong class="label"></strong>
+              </div>
+              <div class="days">
+                <span>Su</span>
+                <span>Mo</span>
+                <span>Tu</span>
+                <span>We</span>
+                <span>Th</span>
+                <span>Fr</span>
+                <span>Sa</span>
+              </div>
+              <div class="dates"></div>
+            </div>
+
+            <div class="action-menu">
+              <span class="selection"></span>
+
+              <button class="cancel">Cancel</button>
+              <button class="apply">Apply</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="types">
+        <div class="box">
+          <div class="standard">
+            <h1>Standard Room</h1>
+            <div class="room-detail">
+              <img src="../image/standard1.jpeg" alt="standard" width="300px" />
+              <div class="desc-info">
+                <div class="room-desc">
+                  <h2>Description</h2>
+                  <p>
+                    A 26 sqm Standard room located on second to fourth floor,
+                    The Standard Room offers a street view. Breakfast is
+                    included.
+                  </p>
+                </div>
+                <div class="room-info">
+                  <h2>Room Information</h2>
+                  <div class="content">
+                    <div class="area">
+                      <i data-feather="maximize"></i>
+                      <p>26 sqm</p>
+                    </div>
+                    <div class="capac">
+                      <i data-feather="users"></i>
+                      <p>2 people</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="room-fac">
+                <div class="room-fac-title">
+                  <h2>Facilities</h2>
+                </div>
+                <div class="room-fac-list">
+                  <li>AC</li>
+                  <li>Mini bar</li>
+                  <li>TV</li>
+                  <li>Hair dryer</li>
+                  <li>Shower</li>
+                  <li>Hot water</li>
+                  <li>Toiletries</li>
+                </div>
+              </div>
+            </div>
+            <div class="avail">
+              <p>Only x room(s) left!</p>
+              <button class="btn" id="choosesuite">Choose</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="box">
+          <div class="deluxe">
+            <h1>Deluxe Room</h1>
+            <div class="room-detail">
+              <img src="../image/deluxe1.jpeg" alt="standard" width="300px" />
+              <div class="desc-info">
+                <div class="room-desc">
+                  <h2>Description</h2>
+                  <p>
+                    27 sqm Deluxe Room located on Ground to fourth floor. The
+                    Deluxe Room offers a hilarious scenery of Villages.
+                    Breakfast is included.
+                  </p>
+                </div>
+                <div class="room-info">
+                  <h2>Room Information</h2>
+                  <div class="content">
+                    <div class="area">
+                      <i data-feather="maximize"></i>
+                      <p>27 sqm</p>
+                    </div>
+                    <div class="capac">
+                      <i data-feather="users"></i>
+                      <p>2 people</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="room-fac">
+                <div class="room-fac-title">
+                  <h2>Facilities</h2>
+                </div>
+                <div class="room-fac-list">
+                  <li>AC</li>
+                  <li>Mini bar</li>
+                  <li>TV</li>
+                  <li>Brankas</li>
+                  <li>Hair dryer</li>
+                  <li>Shower</li>
+                  <li>Bath tub</li>
+                  <li>Hot water</li>
+                  <li>Toiletries</li>
+                </div>
+              </div>
+            </div>
+            <div class="avail">
+              <p>Only x room(s) left!</p>
+              <button class="btn" id="choosesuite">Choose</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="box">
+          <div class="suite">
+            <h1>Suite Room</h1>
+            <div class="room-detail">
+              <img src="../image/suite1.jpeg" alt="standard" width="300px" />
+              <div class="desc-info">
+                <div class="room-desc">
+                  <h2>Description</h2>
+                  <p>
+                    30 sqm Suite Room located on Ground to fourth floor. The
+                    Suite Room offers a beautiful scenery city views. This
+                    spacious room ensuite with sofa. Breakfast is included.
+                  </p>
+                </div>
+                <div class="room-info">
+                  <h2>Room Information</h2>
+                  <div class="content">
+                    <div class="area">
+                      <i data-feather="maximize"></i>
+                      <p>34 sqm</p>
+                    </div>
+                    <div class="capac">
+                      <i data-feather="users"></i>
+                      <p>4 people</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="room-fac">
+                <div class="room-fac-title">
+                  <h2>Facilities</h2>
+                </div>
+                <div class="room-fac-list">
+                  <li>Balcony</li>
+                  <li>Sofa</li>
+                  <li>AC</li>
+                  <li>Mini bar</li>
+                  <li>TV</li>
+                  <li>Brankas</li>
+                  <li>Hair dryer</li>
+                  <li>Shower</li>
+                  <li>Bath tub</li>
+                  <li>Hot water</li>
+                  <li>Toiletries</li>
+                </div>
+              </div>
+            </div>
+            <div class="avail">
+              <p>Only x room(s) left!</p>
+              <button class="btn" id="choosesuite">Choose</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="box">
+          <div class="pres">
+            <h1>President Room</h1>
+            <div class="room-detail">
+              <img src="../image/pres2.jpeg" alt="standard" width="300px" />
+              <div class="desc-info">
+                <div class="room-desc">
+                  <h2>Description</h2>
+                  <p>
+                    30 sqm Suite Room located on Ground to fourth floor. The
+                    Suite Room offers a beautiful scenery city views. This
+                    spacious room ensuite with sofa. Breakfast is included.
+                  </p>
+                </div>
+                <div class="room-info">
+                  <h2>Room Information</h2>
+                  <div class="content">
+                    <div class="area">
+                      <i data-feather="maximize"></i>
+                      <p>40 sqm</p>
+                    </div>
+                    <div class="capac">
+                      <i data-feather="users"></i>
+                      <p>6 people</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="room-fac">
+                <div class="room-fac-title">
+                  <h2>Facilities</h2>
+                </div>
+                <div class="room-fac-list">
+                  <li>Balcony</li>
+                  <li>Living room</li>
+                  <li>AC</li>
+                  <li>Mini kitchen</li>
+                  <li>Dining area</li>
+                  <li>TV</li>
+                  <li>Brankas</li>
+                  <li>Hair dryer</li>
+                  <li>Shower</li>
+                  <li>Bath tub</li>
+                  <li>Hot water</li>
+                  <li>Toiletries</li>
+                </div>
+              </div>
+            </div>
+            <div class="avail">
+              <p>Only x room(s) left!</p>
+              <button class="btn" id="choosesuite">Choose</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <!-- Main End -->
+
+    <!-- Footer Section -->
+    <footer>
+      <div class="credit">
+        <img src="../image/eepy.png" alt="eepy logo" width="96" height="54" />
+        <p>Created by Neb & Shab | &copy; 2025</p>
+      </div>
+    </footer>
+    <!-- Footer End -->
+
+    <!-- Icons -->
+    <script>
+      feather.replace();
+    </script>
+
+    <!-- JS -->
+    <script src="../script.js"></script>
+  </body>
+</html>
