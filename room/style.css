@@ -437,9 +437,21 @@ body {
 
 .types .box h1 {
   margin-top: 1rem;
-  margin-bottom: 1rem;
   align-items: left;
   text-align: left;
+}
+
+.types .box p.price {
+  margin-bottom: 1rem;
+  align-items: left;
+  text-align: center;
+  font-weight: 700;
+  font-size: small;
+  color: var(--bg);
+  background-color: var(--primary);
+  border-radius: 50px;
+  max-width: 150px;
+  padding: 0.2rem 0;
 }
 
 /* Room Image */
